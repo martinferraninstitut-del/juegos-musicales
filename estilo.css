@@ -1,0 +1,70 @@
+:root {
+  color-scheme: dark;
+  --fondo: #1c0540; --panel: #35107a; --texto: #fff; --suave: #d9c8ff;
+  --rosa: #ff2e93; --cian: #19e3ff; --amarillo: #ffe21f; --verde: #35f08a; --tinta: #1c0540;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; min-height: 100vh; color: var(--texto);
+  background: radial-gradient(circle at 15% 0, #7a12a8 0, transparent 45%), radial-gradient(circle at 100% 35%, #0b4fb3 0, transparent 40%), var(--fondo);
+  font: 700 20px/1.3 system-ui, Roboto, sans-serif;
+}
+header { display: flex; align-items: center; min-height: 56px; padding: 4px 16px; max-width: 560px; margin: auto; }
+#version { margin-left: auto; color: var(--suave); font-size: 15px; }
+main { max-width: 560px; margin: auto; padding: 0 16px 32px; }
+section { display: grid; gap: 14px; }
+h1 { font-size: clamp(44px, 14vw, 68px); line-height: .95; font-weight: 900; margin: 8px 0 14px; }
+p { margin: 0; }
+small { display: block; font-size: 16px; font-weight: 600; }
+
+button, .boton {
+  display: grid; place-content: center; width: 100%; min-height: 72px; padding: 10px 14px; border: 0; border-radius: 20px;
+  background: var(--panel); color: var(--texto); font: inherit; font-size: 24px; font-weight: 800; text-align: center; text-decoration: none;
+  cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere;
+}
+button:active { transform: scale(.97); }
+button:focus-visible, .boton:focus-visible, summary:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+button:disabled { opacity: .6; cursor: default; }
+.rosa { background: var(--rosa); color: var(--tinta); }
+.cian { background: var(--cian); color: var(--tinta); }
+.amarillo { background: var(--amarillo); color: var(--tinta); }
+.verde { background: var(--verde); color: var(--tinta); }
+.juego { min-height: 128px; font-size: 32px; font-weight: 900; line-height: 1.1; }
+.grande { min-height: 112px; font-size: 42px; font-weight: 900; }
+.grande.activo { background: #fff; }
+.visto { background: #fff; font-size: 34px; }
+#ver-respuesta { min-height: 88px; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.dos button { padding: 10px 6px; font-size: 22px; }
+.dos .visto { font-size: 30px; }
+.cuatro, #selector { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; }
+#selector button { min-height: 60px; font-size: 28px; }
+#selector [aria-pressed=true] { background: #fff; color: var(--tinta); }
+#volver, .enlace { width: auto; min-height: 48px; font-size: 18px; background: none; padding: 0 8px 0 0; }
+.enlace { display: inline-grid; color: var(--suave); text-decoration: underline; padding: 0 8px; }
+
+#disco {
+  position: relative; width: min(56vw, 240px); aspect-ratio: 1; margin: 4px auto; display: grid; place-content: center;
+}
+#disco::before {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(var(--rosa) 0 12.5%, var(--amarillo) 0 25%, var(--cian) 0 37.5%, var(--verde) 0 50%, var(--rosa) 0 62.5%, var(--amarillo) 0 75%, var(--cian) 0 87.5%, var(--verde) 0);
+}
+#disco::after { content: ''; position: absolute; inset: 13%; border-radius: 50%; background: var(--fondo); }
+#disco.gira::before { animation: girar 4s linear infinite; }
+@keyframes girar { to { transform: rotate(1turn); } }
+#contador { position: relative; z-index: 1; font-size: 76px; font-weight: 900; font-variant-numeric: tabular-nums; }
+#pista { height: 12px; border-radius: 6px; background: var(--panel); overflow: hidden; }
+#barra { height: 100%; background: var(--rosa); transform: scaleX(0); transform-origin: left; transition: transform .25s linear; }
+
+#aviso, #fallo { background: #fff; color: var(--tinta); border-radius: 20px; padding: 16px; margin-bottom: 14px; }
+#fallo { display: grid; gap: 12px; margin: 0; }
+#ajuste { display: grid; gap: 10px; text-align: center; margin-top: 10px; }
+#segundo { color: var(--amarillo); font-size: 28px; }
+#conectado { text-align: center; color: var(--verde); }
+#actualizar { position: sticky; top: 0; z-index: 10; display: block; border-radius: 0; background: var(--verde); color: var(--tinta); font-size: 20px; }
+#actualizar b { text-decoration: underline; }
+summary { min-height: 48px; padding: 12px 0; color: var(--suave); font-size: 16px; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.5 monospace; user-select: text; }
+@media (prefers-reduced-motion: reduce) { #disco.gira::before { animation: none; } #barra { transition: none; } }

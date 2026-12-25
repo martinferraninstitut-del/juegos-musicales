@@ -15,6 +15,7 @@ let dispositivo = null;
 let conectando = null;
 let turno = 0;            // cada orden nueva invalida a las anteriores
 let limite = null;        // posición (ms) en la que hay que parar; null = sin límite
+let sonidoBloqueado = false;
 let avisar = () => {};    // ({estado, posicion, inicio}) => void
 export const alCambiar = fn => { avisar = fn; };
 
@@ -64,7 +65,7 @@ async function conectar() {
       este.addListener(tipo, ({ message }) => { anotar(`${tipo}: ${message}`); mal(new Error(texto)); });
     }
     este.addListener('playback_error', ({ message }) => anotar('playback_error: ' + message));
-    este.addListener('autoplay_failed', () => anotar('autoplay_failed'));
+    este.addListener('autoplay_failed', () => { anotar('autoplay_failed'); sonidoBloqueado = true; });
     este.connect().then(bien => { if (!bien) mal(new Error('No se ha podido conectar el reproductor.')); }, mal);
   });
 }
@@ -103,16 +104,19 @@ const esCancion = (estado, id) => {
   return t?.id === id || t?.linked_from?.id === id; // Spotify puede servir otra edición
 };
 
-/**
- * Hace sonar la canción desde `ms`. Para a los 30 s salvo que `sinLimite` sea true.
- * Hay que llamarla directamente desde un toque: Android exige un gesto para dar sonido.
- */
+/** Android exige un toque para dar sonido: llamarla en el toque previo a escanear. */
+export function activar() {
+  try { Promise.resolve(player?.activateElement()).catch(() => {}); } catch { /* se verá al sonar */ }
+}
+
+/** Hace sonar la canción desde `ms`. Para a los 30 s salvo que `sinLimite` sea true. */
 export async function sonar(id, ms, { sinLimite = false } = {}) {
   const mio = ++turno;
   limite = null;
   avisar({ estado: 'cargando', posicion: ms, inicio: ms });
+  sonidoBloqueado = false;
   try {
-    player?.activateElement();
+    activar();
     await preparar();
     if (mio !== turno) return;
     await ordenarPlay(id, ms);
@@ -124,6 +128,7 @@ export async function sonar(id, ms, { sinLimite = false } = {}) {
       estado = await player?.getCurrentState();
       if (mio !== turno) return;
       if (esCancion(estado, id) && !estado.paused && !estado.loading) break;
+      if (sonidoBloqueado) throw new Error('Android ha bloqueado el sonido. Pulsa Reproducir.');
       if (Date.now() > tope) throw new Error('La canción no ha empezado a sonar. Prueba otra vez.');
       await espera(120);
     }

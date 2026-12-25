@@ -14,14 +14,14 @@
 </head>
 <body>
 <button id="actualizar" hidden>Hay una versión nueva. <b>Actualizar</b></button>
-<header><button id="volver" hidden>← Inicio</button><span id="version"></span></header>
+<header><button id="volver" hidden>← Volver</button><span id="version"></span></header>
 
 <main>
   <p id="aviso" role="alert" hidden></p>
 
   <section id="inicio">
     <h1>Juegos musicales</h1>
-    <button class="juego rosa" disabled>Remember the Music<small>Llega en el paso 2</small></button>
+    <button class="juego rosa" id="ir-remember">Remember the Music<small>Con tus cartas</small></button>
     <button class="juego cian" disabled>Hitster Trivial<small>Llega en el paso 3</small></button>
     <button class="juego amarillo" id="ir-prueba">Prueba de sonido<small>3 canciones</small></button>
     <p id="falta-clave" hidden>Falta la clave de Spotify en la app.</p>
@@ -29,7 +29,28 @@
     <p id="conectado" hidden>Spotify conectado <button id="desconectar" class="enlace">Desconectar</button></p>
   </section>
 
-  <section id="prueba" hidden>
+  <section id="remember" hidden>
+    <h1>Remember the Music</h1>
+    <button id="jugar-carta" class="rosa grande">Escanear carta</button>
+    <div id="sin-registrar" class="tarjeta" role="alert" hidden>
+      <p id="sin-registrar-texto"></p>
+      <a id="abrir-carta" class="boton verde" target="_blank" rel="noopener">Abrir su enlace</a>
+    </div>
+    <button id="registrar-cartas">Registrar cartas</button>
+  </section>
+
+  <section id="escaner" hidden>
+    <video id="camara" playsinline muted></video>
+    <p id="ayuda-escaner">Apunta al QR de la carta</p>
+    <div id="caja-registro">
+      <p id="leida" role="status"></p>
+      <p><b id="cuantas">0</b> cartas</p>
+      <button id="exportar" class="verde">Exportar enlaces</button>
+      <div class="dos"><button id="copiar">Copiar enlaces</button><button id="quitar">Quitar la última</button></div>
+    </div>
+  </section>
+
+  <section id="ronda" hidden>
     <div id="selector" role="group" aria-label="Elegir canción"></div>
     <div id="disco"><span id="contador">30</span></div>
     <div id="pista"><div id="barra"></div></div>
@@ -38,7 +59,7 @@
       <button id="otro" class="cian">Otro trozo</button>
       <button id="seguir" class="cian">Seguir escuchando</button>
     </div>
-    <div id="fallo" role="alert" hidden>
+    <div id="fallo" class="tarjeta" role="alert" hidden>
       <p id="fallo-texto"></p>
       <a id="abrir" class="boton verde" target="_blank" rel="noopener">Abrir en Spotify</a>
       <small>Ojo: Spotify enseña el artista y el título.</small>
@@ -48,6 +69,7 @@
       <button id="ver-anio" class="amarillo" data-ver="Ver año">Ver año</button>
     </div>
     <button id="ver-respuesta" class="amarillo" data-ver="Ver respuesta">Ver respuesta</button>
+    <button id="siguiente" class="rosa" hidden>Siguiente carta</button>
     <div id="ajuste">
       <p>Empieza en <b id="segundo"></b></p>
       <div class="cuatro">

@@ -58,8 +58,16 @@ button:disabled { opacity: .6; cursor: default; }
 #pista { height: 12px; border-radius: 6px; background: var(--panel); overflow: hidden; }
 #barra { height: 100%; background: var(--rosa); transform: scaleX(0); transform-origin: left; transition: transform .25s linear; }
 
-#aviso, #fallo { background: #fff; color: var(--tinta); border-radius: 20px; padding: 16px; margin-bottom: 14px; }
-#fallo { display: grid; gap: 12px; margin: 0; }
+#aviso, .tarjeta { background: #fff; color: var(--tinta); border-radius: 20px; padding: 16px; margin-bottom: 14px; }
+main .tarjeta { display: grid; gap: 12px; margin: 0; }
+#siguiente { min-height: 96px; font-size: 32px; font-weight: 900; }
+#camara { width: 100%; height: 44vh; object-fit: cover; border-radius: 20px; background: #000; }
+#ayuda-escaner { text-align: center; font-size: 28px; }
+#caja-registro { display: grid; gap: 12px; text-align: center; }
+#cuantas { font-size: 88px; line-height: 1; font-weight: 900; font-variant-numeric: tabular-nums; }
+#leida { min-height: 60px; display: grid; place-content: center; border-radius: 16px; background: var(--panel); font-size: 24px; padding: 8px; }
+#leida.bien { background: var(--verde); color: var(--tinta); }
+#leida.mal { background: var(--amarillo); color: var(--tinta); }
 #ajuste { display: grid; gap: 10px; text-align: center; margin-top: 10px; }
 #segundo { color: var(--amarillo); font-size: 28px; }
 #conectado { text-align: center; color: var(--verde); }

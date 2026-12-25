@@ -2,7 +2,7 @@
 import { leer, guardar } from './almacen.js';
 import * as rep from './reproductor.js';
 import { ponerCancion, reproducir } from './ronda.js';
-import { $, mostrar, pantallaEncendida, registrarSalida } from './pantalla.js';
+import { $, escribir, mostrar, pantallaEncendida, registrarSalida } from './pantalla.js';
 
 const PUNTOS = [7, 5, 3, 2];
 const NOMBRES = ['Historia', 'Trivia', 'Álbum', 'Canción'];
@@ -46,7 +46,7 @@ function nuevaCancion() {
   $('vuelta').hidden = !todas;
   const a = $('pista-artista');
   a.classList.remove('visto');
-  a.textContent = 'Ver artista';
+  escribir(a, 'Ver artista');
   pintarPista();
 }
 
@@ -55,8 +55,8 @@ function pintarPista() {
   $('puntos').textContent = PUNTOS[paso];
   $('pistas').dataset.puntos = PUNTOS[paso];
   $('tipo-pista').textContent = NOMBRES[paso];
-  $('texto-pista').textContent = [p.historia, p.trivia, p.album, actual.tituloPista ?? actual.titulo][paso];
   $('texto-pista').classList.toggle('corta', paso > 1);
+  escribir($('texto-pista'), [p.historia, p.trivia, p.album, actual.tituloPista ?? actual.titulo][paso]);
   $('mas-pistas').hidden = paso === 3;
   $('pista-anterior').disabled = paso === 0;
 }
@@ -71,7 +71,7 @@ $('mas-pistas').onclick = () => { paso++; pintarPista(); };
 $('pista-anterior').onclick = () => { paso--; pintarPista(); };
 $('pista-artista').onclick = e => {
   const visto = e.currentTarget.classList.toggle('visto');
-  e.currentTarget.textContent = visto ? actual.artista : 'Ver artista';
+  escribir(e.currentTarget, visto ? actual.artista : 'Ver artista');
 };
 $('que-suene').onclick = () => {
   mostrar('ronda', 'pistas');

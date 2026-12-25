@@ -2,7 +2,7 @@
 import { leer, guardar } from './almacen.js';
 import * as rep from './reproductor.js';
 import { DURACION_TROZO_MS } from './config.js';
-import { $, pantallaEncendida, registrarSalida } from './pantalla.js';
+import { $, escribir, pantallaEncendida, registrarSalida } from './pantalla.js';
 
 let cancion = null;
 let inicioTrozo = null;   // ms del trozo que ha sonado por última vez
@@ -23,7 +23,7 @@ export function ponerCancion(c) {
   sinCorte = false;
   for (const b of document.querySelectorAll('[data-ver]')) {
     b.classList.remove('visto');
-    b.textContent = b.dataset.ver;
+    escribir(b, b.dataset.ver);
   }
   $('fallo').hidden = true;
   $('abrir').href = 'https://open.spotify.com/track/' + c.id;
@@ -34,7 +34,7 @@ export const reproducir = () => sonarDesde(inicioDe(cancion) * 1000);
 
 function revelar(boton, texto) {
   const visto = boton.classList.toggle('visto');
-  boton.textContent = visto ? texto : boton.dataset.ver;
+  escribir(boton, visto ? texto : boton.dataset.ver);
 }
 
 function pintar() {

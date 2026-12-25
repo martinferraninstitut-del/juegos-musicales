@@ -22,6 +22,20 @@ export function aviso(texto) {
   $('aviso').hidden = !texto;
 }
 
+/** Escribe un texto y encoge la letra hasta que quepan las palabras enteras, sin partirlas. */
+export function escribir(caja, texto) {
+  caja.style.fontSize = '';
+  caja.textContent = texto;
+  if (!texto) return;
+  const e = getComputedStyle(caja);
+  const ancho = caja.clientWidth - parseFloat(e.paddingLeft) - parseFloat(e.paddingRight);
+  caja.style.overflowWrap = 'normal'; // después de medir: sin partir palabras, el botón se ensancha
+  const r = document.createRange();
+  r.selectNodeContents(caja);
+  for (let t = parseFloat(e.fontSize); t > 14 && r.getBoundingClientRect().width > ancho - 1;) caja.style.fontSize = `${--t}px`;
+  caja.style.overflowWrap = '';
+}
+
 let bloqueo = null;
 let quiere = false;
 export async function pantallaEncendida(si) {

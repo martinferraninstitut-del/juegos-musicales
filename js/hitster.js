@@ -55,7 +55,7 @@ function pintarPista() {
   $('puntos').textContent = PUNTOS[paso];
   $('pistas').dataset.puntos = PUNTOS[paso];
   $('tipo-pista').textContent = NOMBRES[paso];
-  $('texto-pista').textContent = [p.historia, p.trivia, p.album, actual.titulo][paso];
+  $('texto-pista').textContent = [p.historia, p.trivia, p.album, actual.tituloPista ?? actual.titulo][paso];
   $('texto-pista').classList.toggle('corta', paso > 1);
   $('mas-pistas').hidden = paso === 3;
   $('pista-anterior').disabled = paso === 0;

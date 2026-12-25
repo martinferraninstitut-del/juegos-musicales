@@ -43,3 +43,34 @@
 - 4 Non Blondes · What's Up? · puesto 1992 · El single es de 1993, pero ya estaba en el disco, de 1992.
 - Will Smith · Gettin' Jiggy wit It · puesto 1997 · El single es de 1998, pero ya estaba en el disco, de 1997.
 - Fatboy Slim · Right Here, Right Now · puesto 1998 · El single es de 1999, pero ya estaba en el disco, de 1998.
+- Bombai · Solo si es contigo · puesto 2017 · Suena la versión con Bebe, de 2017; la primera, sin Bebe, es de 2015. La fecha exacta no está clara.
+- The Hues Corporation · Rock the Boat · puesto 1973 · El single es de 1974, pero ya estaba en el disco, de 1973.
+- Bomba Estéreo · Soy yo · puesto 2015 · El single es de 2016, pero ya estaba en el disco, de 2015.
+- Dolores Vargas · Achilipú · puesto 1970 · Grabada en 1970; no se ha encontrado la fecha exacta del single.
+- Pecos · Háblame de ti · puesto 1979 · Spotify dice 1978; el disco Un par de corazones es de 1979.
+- José de Rico y Henry Méndez · Rayos de sol · puesto 2011 · Wikipedia y Spotify dicen 2011; el éxito fue en 2012.
+- Coz · Las chicas son guerreras · puesto 1981 · No confirmado: Amazon da los derechos de 1980. Comprobar.
+- Lipps Inc. · Funkytown · puesto 1979 · El single es de 1980, pero ya estaba en el disco, de 1979.
+- Nil Moliner · Mi religión · puesto 2019 · El single es de 2019; el disco, de 2020.
+- Luis Aguilé · La vida pasa felizmente · puesto 1971 · No confirmado: solo se sabe que salió entre 1968 y 1974. Comprobar.
+- Proyecto Uno · El tiburón · puesto 1993 · Spotify dice 1997; el disco In da House es de 1993. En España triunfó en 1995.
+- Georgie Dann · Bimbó 92 · puesto 1992 · Suena la versión de 1992; la canción original, El bimbó, es de 1975.
+- Zzoilo y Aitana · Mon amour · puesto 2021 · Suena la versión con Aitana, de 2021; la original es de 2020.
+- Carlinhos Brown · María Caipirinha · puesto 2004 · Triunfó en 2004; no se ha encontrado la fecha exacta.
+- Eiffel 65 · Blue (Da Ba Dee) · puesto 1998 · El single europeo es de 1999, pero salió antes en Italia, en 1998.
+- Chocolate · Mayonesa · puesto 2000 · Wikipedia dice 2001; la prensa uruguaya y Spotify, 2000.
+- Cyndi Lauper · Time After Time · puesto 1983 · El single es de 1984, pero ya estaba en el disco, de 1983.
+- Sia · Unstoppable · puesto 2016 · El single es de 2022, pero ya estaba en el disco, de 2016.
+- Beyoncé · Halo · puesto 2008 · El single es de 2009, pero ya estaba en el disco, de 2008.
+- Amistades Peligrosas · Me haces tanto bien · puesto 1993 · Casi todas las webs dicen 1993; una dice 1995, igual que Spotify.
+- Madonna · Material Girl · puesto 1984 · El single es de 1985, pero ya estaba en el disco, de 1984.
+- Michael Jackson · Beat It · puesto 1982 · El single es de 1983, pero ya estaba en el disco, de 1982.
+- Blondie · One Way or Another · puesto 1978 · El single es de 1979, pero ya estaba en el disco, de 1978.
+- Los Chunguitos · Dame veneno · puesto 1977 · Unas webs dicen 1976 y otras 1977 (su primer disco es de 1977).
+- Aleks Syntek y Ana Torroja · Duele el amor · puesto 2003 · Salió en diciembre de 2003; el disco es de 2004.
+- Kali Uchis · Telepatía · puesto 2020 · El single es de 2021, pero ya estaba en el disco, de 2020.
+- Craig David y Sting · Rise & Fall · puesto 2002 · El single es de 2003, pero ya estaba en el disco, de 2002.
+- M.I.A. · Paper Planes · puesto 2007 · El single es de 2008, pero ya estaba en el disco, de 2007.
+- Leona Lewis · Better in Time · puesto 2007 · El single es de 2008, pero ya estaba en el disco, de 2007.
+- MGMT · Kids · puesto 2007 · El single es de 2008, pero ya estaba en el disco, de 2007.
+- The Strokes · Reptilia · puesto 2003 · El single es de 2004, pero ya estaba en el disco, de 2003.

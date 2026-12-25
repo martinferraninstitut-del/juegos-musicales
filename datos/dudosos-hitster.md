@@ -10,3 +10,36 @@
 - Rage Against the Machine · Killing in the Name · puesto 1992 · Salió antes en una casete autoeditada (MusicBrainz: 1991), pero suena la versión del disco, de 1992. https://en.wikipedia.org/wiki/Killing_in_the_Name
 - Guns N' Roses · Welcome to the Jungle · puesto 1987 · MusicBrainz tiene una ficha de 1985, pero el single salió en septiembre de 1987. https://en.wikipedia.org/wiki/Welcome_to_the_Jungle
 - Metallica · Nothing Else Matters · puesto 1991 · El single es de 1992, pero el disco salió el 12 de agosto de 1991. https://en.wikipedia.org/wiki/Metallica_(album)
+- The Pretenders · Don't Get Me Wrong · puesto 1986 · Spotify dice 1987; el single salió el 22 de septiembre de 1986. https://en.wikipedia.org/wiki/Don%27t_Get_Me_Wrong
+- The Strokes · Last Nite · puesto 2001 · MusicBrainz tiene una ficha de 2000; el single salió en octubre de 2001. https://en.wikipedia.org/wiki/Last_Nite
+- Luz Casal · Rufino · puesto 1985 · MusicBrainz dice 1999; está en el disco Luz III, de 1985. https://es.wikipedia.org/wiki/Luz_Casal
+- Roxette · Sleeping in My Car · puesto 1994 · MusicBrainz tiene una ficha de 1993; salió el 7 de marzo de 1994. https://en.wikipedia.org/wiki/Sleeping_in_My_Car
+- Evanescence · Bring Me to Life · puesto 2003 · MusicBrainz tiene una ficha de 2002; salió en enero de 2003. https://en.wikipedia.org/wiki/Bring_Me_to_Life
+- Take That · Back for Good · puesto 1995 · MusicBrainz tiene una ficha de 1994; salió el 27 de marzo de 1995. https://en.wikipedia.org/wiki/Back_for_Good_(song)
+- The Rolling Stones · Angie · puesto 1973 · MusicBrainz dice 1976; salió el 20 de agosto de 1973. https://en.wikipedia.org/wiki/Angie_(song)
+- Bruno Mars · Locked Out of Heaven · puesto 2012 · MusicBrainz tiene una ficha de 2010; salió el 1 de octubre de 2012. https://en.wikipedia.org/wiki/Locked_Out_of_Heaven
+- Duran Duran · Ordinary World · puesto 1992 · El disco y el single británico son de 1993, pero salió el 19 de diciembre de 1992. https://en.wikipedia.org/wiki/Ordinary_World_(song)
+- Destiny's Child · Say My Name · puesto 1999 · MusicBrainz tiene una ficha de 1998; el single salió en octubre de 1999. https://en.wikipedia.org/wiki/Say_My_Name
+- Depeche Mode · Personal Jesus · puesto 1989 · MusicBrainz tiene una ficha de 1985; salió en agosto de 1989. https://en.wikipedia.org/wiki/Personal_Jesus
+- The Cranberries · Dreams · puesto 1992 · Hubo una maqueta en 1990, solo en Irlanda; suena la versión que salió en octubre de 1992. https://en.wikipedia.org/wiki/Dreams_(The_Cranberries_song)
+- Camilo Sesto · Perdóname · puesto 1980 · Spotify dice 1982; está en el disco Amaneciendo, de 1980. https://en.wikipedia.org/wiki/Amaneciendo
+- Vengaboys · Boom, Boom, Boom, Boom!! · puesto 1998 · Spotify dice 1999; el single salió el 16 de octubre de 1998. https://en.wikipedia.org/wiki/Boom,_Boom,_Boom,_Boom!!
+- David Bisbal · A partir de hoy · puesto 2018 · El disco es de 2020; el single salió el 16 de marzo de 2018. https://es.wikipedia.org/wiki/A_partir_de_hoy
+- Anastacia · I'm Outta Love · puesto 2000 · Hubo copias para DJ en noviembre de 1999; salió a la venta el 29 de febrero de 2000. https://en.wikipedia.org/wiki/I%27m_Outta_Love
+- Moloko · Sing It Back · puesto 1999 · La original es de 1998; suena la remezcla de Boris Dlugosch, de 1999. https://en.wikipedia.org/wiki/Sing_It_Back
+- David Guetta · Hey Mama · puesto 2015 · El disco es de 2014; suena la remezcla de Afrojack, de 2015. https://en.wikipedia.org/wiki/Hey_Mama_(David_Guetta_song)
+- Dido · Thank You · puesto 1998 · El single es de 2000; salió antes en la banda sonora de Sliding Doors, de 1998. https://en.wikipedia.org/wiki/Thank_You_(Dido_song)
+- Miguel Ríos · Bienvenidos · puesto 1982 · Spotify dice 1992, por un recopilatorio; es de Rock & Ríos, de 1982. https://es.wikipedia.org/wiki/Miguel_R%C3%ADos
+- Los Rebeldes · Mediterráneo · puesto 1988 · Spotify dice 1986; el disco Más allá del bien y del mal es de 1988. https://es.wikipedia.org/wiki/Los_Rebeldes
+- Andy & Lucas · Son de amores · puesto 2003 · Spotify dice 2001; es de su primer disco, de 2003. https://en.wikipedia.org/wiki/Andy_%26_Lucas
+- Leño · Maneras de vivir · puesto 1981 · Grabada en 1980, pero el single es de 1981. https://es.wikipedia.org/wiki/Le%C3%B1o
+- Roberto Carlos · El gato que está triste y azul · puesto 1972 · Alguna web dice 1979; el disco en español es de 1972. https://es.wikipedia.org/wiki/Un_gato_en_la_oscuridad
+- Sheryl Crow · All I Wanna Do · puesto 1993 · El single es de 1994, pero ya estaba en el disco, de 1993.
+- Santana · Corazón espinado · puesto 1999 · El single es de 2000, pero ya estaba en el disco, de 1999.
+- Mariah Carey · Without You · puesto 1993 · El single es de 1994, pero ya estaba en el disco, de 1993.
+- Spin Doctors · Two Princes · puesto 1991 · El single es de 1993, pero ya estaba en el disco, de 1991.
+- Kelly Clarkson · Stronger · puesto 2011 · El single es de 2012, pero ya estaba en el disco, de 2011.
+- Imagine Dragons · Demons · puesto 2012 · El single es de 2013, pero ya estaba en el disco, de 2012.
+- 4 Non Blondes · What's Up? · puesto 1992 · El single es de 1993, pero ya estaba en el disco, de 1992.
+- Will Smith · Gettin' Jiggy wit It · puesto 1997 · El single es de 1998, pero ya estaba en el disco, de 1997.
+- Fatboy Slim · Right Here, Right Now · puesto 1998 · El single es de 1999, pero ya estaba en el disco, de 1998.

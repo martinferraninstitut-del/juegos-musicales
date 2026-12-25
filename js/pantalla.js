@@ -4,7 +4,7 @@ const alSalir = [];
 /** Lo que haya que apagar al cambiar de pantalla (música, cámara). */
 export const registrarSalida = fn => alSalir.push(fn);
 
-const ANTERIOR = { remember: 'inicio', escaner: 'remember', ronda: 'inicio' };
+const ANTERIOR = { remember: 'inicio', hitster: 'inicio', pistas: 'hitster', escaner: 'remember', ronda: 'inicio' };
 let anterior = 'inicio';
 
 export function mostrar(pantalla, volverA = ANTERIOR[pantalla]) {
@@ -15,7 +15,7 @@ export function mostrar(pantalla, volverA = ANTERIOR[pantalla]) {
   aviso('');
   scrollTo(0, 0);
 }
-export const volver = () => mostrar(anterior);
+export const volver = () => { const a = anterior; mostrar(a); document.dispatchEvent(new CustomEvent('volver', { detail: a })); };
 
 export function aviso(texto) {
   $('aviso').textContent = texto || '';

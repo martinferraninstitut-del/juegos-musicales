@@ -22,7 +22,7 @@
   <section id="inicio">
     <h1>Juegos musicales</h1>
     <button class="juego rosa" id="ir-remember">Remember the Music<small>Con tus cartas</small></button>
-    <button class="juego cian" disabled>Hitster Trivial<small>Llega en el paso 3</small></button>
+    <button class="juego cian" id="ir-hitster">Hitster Trivial<small>Temazos y Bingo</small></button>
     <button class="juego amarillo" id="ir-prueba">Prueba de sonido<small>3 canciones</small></button>
     <p id="falta-clave" hidden>Falta la clave de Spotify en la app.</p>
     <button id="conectar" class="verde" hidden>Conectar Spotify</button>
@@ -37,6 +37,24 @@
       <a id="abrir-carta" class="boton verde" target="_blank" rel="noopener">Abrir su enlace</a>
     </div>
     <button id="registrar-cartas">Registrar cartas</button>
+  </section>
+
+  <section id="hitster" hidden>
+    <h1>Hitster Trivial</h1>
+    <div class="tres" role="group" aria-label="Elegir lista">
+      <button data-lista="temazos">Temazos</button><button data-lista="bingo">Bingo</button><button data-lista="mezcla">Las dos</button>
+    </div>
+    <button id="nueva" class="cian grande">Nueva canción</button>
+    <p id="quedan"></p>
+  </section>
+
+  <section id="pistas" hidden>
+    <p id="vuelta" hidden>¡Ya han salido todas! Empezamos otra vuelta.</p>
+    <div id="marcador"><b id="puntos"></b><span>puntos<small id="tipo-pista"></small></span></div>
+    <p id="texto-pista" aria-live="polite"></p>
+    <button id="mas-pistas" class="cian">Siguiente pista</button>
+    <button id="que-suene" class="rosa">¡Que suene la canción!</button>
+    <div class="dos"><button id="pista-anterior">Pista anterior</button><button id="pista-artista" class="amarillo">Ver artista</button></div>
   </section>
 
   <section id="escaner" hidden>
@@ -70,6 +88,7 @@
     </div>
     <button id="ver-respuesta" class="amarillo" data-ver="Ver respuesta">Ver respuesta</button>
     <button id="siguiente" class="rosa" hidden>Siguiente carta</button>
+    <button id="otra-cancion" class="cian" hidden>Nueva canción</button>
     <div id="ajuste">
       <p>Empieza en <b id="segundo"></b></p>
       <div class="cuatro">

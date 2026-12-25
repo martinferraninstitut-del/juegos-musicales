@@ -34,7 +34,7 @@ async function login() {
     }).listen(8123, '127.0.0.1').on('error', mal);
     const t = setTimeout(() => { s.close(); mal(new Error('Nadie ha iniciado sesión en 5 minutos')); }, 300000);
     console.log('Abre esta dirección para dar permiso:\n' + url);
-    if (process.platform === 'win32') spawn('rundll32', ['url.dll,FileProtocolHandler', url], { detached: true, stdio: 'ignore' }).unref();
+    if (process.platform === 'win32') spawn('powershell', ['-NoProfile', '-Command', `Start-Process '${url}'`], { stdio: 'ignore' });
   });
   await token({ grant_type: 'authorization_code', code, redirect_uri: VUELTA, code_verifier: verifier });
 }

@@ -5,8 +5,8 @@ const CACHE = PREFIJO + self.APP_VERSION;
 const ARCHIVOS = [
   './', 'version.js', 'estilo.css', 'manifest.webmanifest',
   'js/app.js', 'js/config.js', 'js/almacen.js', 'js/sesion.js', 'js/reproductor.js', 'js/actualizar.js',
-  'js/pantalla.js', 'js/ronda.js', 'js/escaner.js', 'js/remember.js',
-  'datos/prueba.json', 'datos/cartas.json',
+  'js/pantalla.js', 'js/ronda.js', 'js/escaner.js', 'js/remember.js', 'js/hitster.js',
+  'datos/prueba.json', 'datos/cartas.json', 'datos/hitster.json',
   'iconos/icono-192.png', 'iconos/icono-512.png', 'iconos/icono-maskable-512.png',
 ];
 

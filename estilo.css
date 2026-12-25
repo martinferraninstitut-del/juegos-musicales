@@ -60,7 +60,20 @@ button:disabled { opacity: .6; cursor: default; }
 
 #aviso, .tarjeta { background: #fff; color: var(--tinta); border-radius: 20px; padding: 16px; margin-bottom: 14px; }
 main .tarjeta { display: grid; gap: 12px; margin: 0; }
-#siguiente { min-height: 96px; font-size: 32px; font-weight: 900; }
+#siguiente, #otra-cancion { min-height: 96px; font-size: 32px; font-weight: 900; }
+#mas-pistas, #que-suene { min-height: 88px; font-size: 30px; font-weight: 900; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tres button { font-size: 20px; padding: 8px 4px; }
+.tres [aria-pressed=true] { background: #fff; color: var(--tinta); }
+#quedan, #vuelta { text-align: center; }
+#marcador { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 32px; font-weight: 900; }
+#puntos { font-size: 150px; line-height: .9; font-weight: 900; color: var(--color); }
+#pistas { --color: var(--rosa); }
+#pistas[data-puntos="5"] { --color: var(--amarillo); }
+#pistas[data-puntos="3"] { --color: var(--cian); }
+#pistas[data-puntos="2"] { --color: var(--verde); }
+#texto-pista { display: grid; place-content: center; min-height: 230px; padding: 18px; border-radius: 20px; background: #fff; color: var(--tinta); font-size: 28px; line-height: 1.25; text-align: center; text-wrap: balance; }
+#texto-pista.corta { font-size: 42px; font-weight: 900; line-height: 1.1; overflow-wrap: anywhere; }
 #camara { width: 100%; height: 44vh; object-fit: cover; border-radius: 20px; background: #000; }
 #ayuda-escaner { text-align: center; font-size: 28px; }
 #caja-registro { display: grid; gap: 12px; text-align: center; }

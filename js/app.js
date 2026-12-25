@@ -3,6 +3,7 @@ import * as rep from './reproductor.js';
 import { $, mostrar, volver, aviso } from './pantalla.js';
 import { ponerCancion, alPerderSesion } from './ronda.js';
 import { cargarCartas } from './remember.js';
+import { cargarHitster, pintarMenu } from './hitster.js';
 import { vigilarActualizaciones } from './actualizar.js';
 
 let prueba = [];
@@ -30,9 +31,11 @@ $('conectar').onclick = () => sesion.iniciarSesion();
 $('desconectar').onclick = () => { rep.parar(); sesion.cerrarSesion(); location.reload(); };
 $('volver').onclick = volver;
 $('ir-remember').onclick = () => entrar('remember');
+$('ir-hitster').onclick = () => { if (entrar('hitster')) pintarMenu(); };
+document.addEventListener('volver', e => { if (e.detail === 'hitster') pintarMenu(); });
 $('ir-prueba').onclick = () => {
   if (!entrar('ronda')) return;
-  $('siguiente').hidden = true;
+  $('siguiente').hidden = $('otra-cancion').hidden = true;
   $('selector').hidden = false;
   elegirPrueba(0);
 };
@@ -43,6 +46,7 @@ async function arrancar() {
   try { await sesion.completarLogin(); } catch (e) { aviso(e.message); }
   pintarSesion();
   await cargarCartas();
+  await cargarHitster();
   prueba = await (await fetch('datos/prueba.json')).json();
   $('selector').replaceChildren(...prueba.map((_, i) => {
     const b = document.createElement('button');

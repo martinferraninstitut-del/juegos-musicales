@@ -47,7 +47,7 @@ function leerJugada(texto) {
   if (c) {
     mostrar('ronda', 'remember');
     $('siguiente').hidden = false;
-    $('selector').hidden = true;
+    $('selector').hidden = $('otra-cancion').hidden = true;
     ponerCancion(c);
     reproducir();
     return;

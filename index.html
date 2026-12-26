@@ -47,15 +47,24 @@
     </div>
     <button id="nueva" class="cian grande">Nueva canción</button>
     <p id="quedan"></p>
+    <button id="ver-ocultas" class="enlace" hidden></button>
+  </section>
+
+  <section id="ocultas" hidden>
+    <h1>Canciones ocultas</h1>
+    <p id="sin-ocultas">No hay ninguna canción oculta.</p>
+    <ul id="lista-ocultas"></ul>
   </section>
 
   <section id="pistas" hidden>
+    <p id="aviso-oculta" role="status" hidden>Canción ocultada <button id="deshacer" class="enlace">Deshacer</button></p>
     <p id="vuelta" hidden>¡Ya han salido todas! Empezamos otra vuelta.</p>
     <div id="marcador"><b id="puntos"></b><span>puntos<small id="tipo-pista"></small></span></div>
     <p id="texto-pista" aria-live="polite"></p>
     <button id="mas-pistas" class="cian">Siguiente pista</button>
     <button id="que-suene" class="rosa">¡Que suene la canción!</button>
     <div class="dos"><button id="pista-anterior">Pista anterior</button><button id="pista-artista" class="amarillo">Ver artista</button></div>
+    <button id="ocultar" class="enlace">No la conocemos: ocultar canción</button>
   </section>
 
   <section id="escaner" hidden>
@@ -90,6 +99,7 @@
     <button id="ver-respuesta" class="amarillo" data-ver="Ver respuesta">Ver respuesta</button>
     <button id="siguiente" class="rosa" hidden>Siguiente carta</button>
     <button id="otra-cancion" class="cian" hidden>Nueva canción</button>
+    <button id="ocultar-ronda" class="enlace">No la conocemos: ocultar canción</button>
     <div id="ajuste">
       <p>Empieza en <b id="segundo"></b></p>
       <div class="cuatro">

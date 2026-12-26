@@ -4,7 +4,7 @@ const alSalir = [];
 /** Lo que haya que apagar al cambiar de pantalla (música, cámara). */
 export const registrarSalida = fn => alSalir.push(fn);
 
-const ANTERIOR = { remember: 'inicio', hitster: 'inicio', pistas: 'hitster', escaner: 'remember', ronda: 'inicio' };
+const ANTERIOR = { remember: 'inicio', hitster: 'inicio', pistas: 'hitster', ocultas: 'hitster', escaner: 'remember', ronda: 'inicio' };
 let anterior = 'inicio';
 
 export function mostrar(pantalla, volverA = ANTERIOR[pantalla]) {

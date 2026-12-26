@@ -67,7 +67,12 @@ main .tarjeta { display: grid; gap: 12px; margin: 0; }
 .listas button:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .listas [aria-pressed=true] { background: #fff; color: var(--tinta); }
 .listas [aria-pressed=true]::before { content: '✓ '; }
-#elige, #quedan, #vuelta { text-align: center; }
+#elige, #quedan, #vuelta, #aviso-oculta { text-align: center; }
+section > .enlace { justify-self: center; }
+#otra-cancion[hidden] + #ocultar-ronda { display: none; }
+#lista-ocultas { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+#lista-ocultas li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; padding: 10px 10px 10px 16px; border-radius: 16px; background: var(--panel); overflow-wrap: anywhere; }
+#lista-ocultas button { width: auto; min-height: 56px; font-size: 18px; background: var(--cian); color: var(--tinta); }
 #marcador { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 32px; font-weight: 900; }
 #puntos { font-size: 150px; line-height: .9; font-weight: 900; color: var(--color); }
 #pistas { --color: var(--rosa); }

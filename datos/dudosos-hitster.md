@@ -74,3 +74,19 @@
 - Leona Lewis · Better in Time · puesto 2007 · El single es de 2008, pero ya estaba en el disco, de 2007.
 - MGMT · Kids · puesto 2007 · El single es de 2008, pero ya estaba en el disco, de 2007.
 - The Strokes · Reptilia · puesto 2003 · El single es de 2004, pero ya estaba en el disco, de 2003.
+- Los Secretos · Déjame · puesto 1980 · Salió en un disco pequeño de 1980; el disco grande es de 1981.
+- Tequila · Salta · puesto 1981 · Es del disco Confidencial, de 1981; no he encontrado la fecha del single.
+- Burning · Qué hace una chica como tú en un sitio como este · puesto 1978 · La película es de 1978; alguna web pone el single en 1979.
+- Danza Invisible · Sabor de amor · puesto 1988 · Suena la versión de 1988; hay otra anterior.
+- La Polla Records · No somos nada · puesto 1987 · Unas webs dicen 1986, igual que Spotify, y otras 1987.
+- Hombres G · Devuélveme a mi chica · puesto 1985 · Wikipedia pone el single en 1986, pero ya estaba en el disco, de 1985.
+- SFDK · El liricista en el tejado · puesto 2003 · Unas webs dicen 2002 y otras 2003.
+- Amaral · Sin ti no soy nada · puesto 2002 · Una ficha de Wikipedia dice 2001; el disco es de 2002.
+- La Oreja de Van Gogh · La playa · puesto 2000 · El single es de 2001, pero ya estaba en el disco, de 2000.
+- Coti · Nada fue un error · puesto 2005 · Suena la versión en directo, de 2005; la original es de 2003.
+- Estopa · Ahora · puesto 2014 · Suena la versión acústica, la única que hay en Spotify.
+- Feid · Luna · puesto 2023 · El single es de 2024, pero ya estaba en el disco, de 2023.
+- Michael Jackson · Smooth Criminal · puesto 1987 · El single es de 1988, pero ya estaba en el disco, de 1987.
+- Guns N' Roses · Sweet Child o' Mine · puesto 1987 · El single es de 1988, pero ya estaba en el disco, de 1987.
+- Laura Pausini · La soledad · puesto 1994 · Suena la versión en español, de 1994; la italiana es de 1993.
+- Taylor Swift · Cruel Summer · puesto 2019 · El single es de 2023, pero ya estaba en el disco, de 2019.

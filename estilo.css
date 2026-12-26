@@ -62,10 +62,12 @@ button:disabled { opacity: .6; cursor: default; }
 main .tarjeta { display: grid; gap: 12px; margin: 0; }
 #siguiente, #otra-cancion { min-height: 96px; font-size: 32px; font-weight: 900; }
 #mas-pistas, #que-suene { min-height: 88px; font-size: 30px; font-weight: 900; }
-.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.tres button { font-size: 20px; padding: 8px 4px; }
-.tres [aria-pressed=true] { background: #fff; color: var(--tinta); }
-#quedan, #vuelta { text-align: center; }
+.listas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.listas button { display: block; font-size: 20px; padding: 8px 4px; }
+.listas button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.listas [aria-pressed=true] { background: #fff; color: var(--tinta); }
+.listas [aria-pressed=true]::before { content: '✓ '; }
+#elige, #quedan, #vuelta { text-align: center; }
 #marcador { display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 32px; font-weight: 900; }
 #puntos { font-size: 150px; line-height: .9; font-weight: 900; color: var(--color); }
 #pistas { --color: var(--rosa); }

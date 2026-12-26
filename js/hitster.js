@@ -14,17 +14,20 @@ export async function cargarHitster() {
   canciones = await (await fetch('datos/hitster.json')).json();
 }
 
-const lista = () => leer('hitster-lista', 'temazos');
-const delGrupo = () => canciones.filter(c => lista() === 'mezcla' || c.listas.includes(lista()));
+// Se pueden combinar varias. Hasta la 0.6.1 se guardaba un solo nombre, o 'mezcla' para Temazos y Bingo.
+const listas = () => {
+  const v = leer('hitster-lista', 'temazos');
+  return Array.isArray(v) ? v : v === 'mezcla' ? ['temazos', 'bingo'] : [v];
+};
+const delGrupo = () => { const l = listas(); return canciones.filter(c => c.listas.some(x => l.includes(x))); };
 const pendientes = () => { const u = new Set(leer('hitster-usadas', [])); return delGrupo().filter(c => !u.has(c.id)); };
 
 export function pintarMenu() {
   for (const b of document.querySelectorAll('[data-lista]')) {
-    b.setAttribute('aria-pressed', b.dataset.lista === lista());
-    b.disabled = b.dataset.lista !== 'mezcla' && !canciones.some(c => c.listas.includes(b.dataset.lista));
+    b.setAttribute('aria-pressed', listas().includes(b.dataset.lista));
   }
   const total = delGrupo().length;
-  $('quedan').textContent = total ? `Quedan ${pendientes().length} de ${total} canciones` : 'Esta lista todavía no tiene canciones';
+  $('quedan').textContent = total ? `Quedan ${pendientes().length} de ${total} canciones` : 'Elige al menos una lista';
   $('nueva').disabled = !total;
 }
 
@@ -64,7 +67,11 @@ function pintarPista() {
 registrarSalida(() => { if (!$('pistas').hidden) pantallaEncendida(false); });
 
 for (const b of document.querySelectorAll('[data-lista]')) {
-  b.onclick = () => { guardar('hitster-lista', b.dataset.lista); pintarMenu(); };
+  b.onclick = () => {
+    const l = listas(), n = b.dataset.lista;
+    guardar('hitster-lista', l.includes(n) ? l.filter(x => x !== n) : [...l, n]);
+    pintarMenu();
+  };
 }
 $('nueva').onclick = $('otra-cancion').onclick = nuevaCancion;
 $('mas-pistas').onclick = () => { paso++; pintarPista(); };

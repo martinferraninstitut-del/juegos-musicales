@@ -101,3 +101,22 @@
 - Jennifer Lopez · Let's Get Loud · puesto 1999 · año del disco; el sencillo es de 2000
 - Alaska y Dinarama · Ni tú ni nadie · puesto 1984 · año del disco; el sencillo es de 1985
 - Mecano · Me cuesta tanto olvidarte · puesto 1986 · año del disco; el sencillo es posterior
+- Antonio Vega · El sitio de mi recreo · puesto 1992 · recopilatorio de 1992 según su discografía; la Wikipedia inglesa dice 1994
+- Miguel Gallardo · Hoy tengo ganas de ti · puesto 1976 · una fuente dice 1975 y otra 1976
+- Los Bravos · La moto · puesto 1966 · grabada en 1966; una ficha dice 1967
+- Macaco · Con la mano levantá · puesto 2006 · año del disco según Spotify; Wikipedia da 2010 para la canción
+- Víctor Manuel · Solo pienso en ti · puesto 1979 · grabada en 1978 y publicada en 1979
+- Osmani García y Pitbull · El taxi · puesto 2014 · primera edición digital en 2014; el éxito fue en 2015
+- Los Chunguitos · Ay, qué dolor · puesto 1980 · confirmado por el usuario
+- Palito Ortega · La felicidad · puesto 1966 · año indicado por el usuario
+- Antonio Machín · Toda una vida · puesto 1946 · año indicado por el usuario (grabación de Machín; la canción es de 1943)
+- José Luis Rodríguez, el Puma · Pavo real · puesto 1980 · año indicado por el usuario
+- Los Panchos · Piel canela · puesto 1964 · año indicado por el usuario (versión de Los Panchos; la canción es de 1952)
+- Luis Eduardo Aute · Pasaba por aquí · puesto 1980 · año indicado por el usuario
+- José Alfredo Jiménez · El rey · puesto 1971 · año indicado por el usuario
+- Elsa Baeza · El Cristo de Palacagüina · puesto 1977 · año indicado por el usuario
+- Guaraná · En la casa de Inés · puesto 2001 · año indicado por el usuario
+- Ángela Carrasco · Quererte a ti · puesto 1979 · aparece en su discografía de 1979
+- Carlos Gardel · Volver · puesto 1935 · año de su discografía; Spotify da otro
+- Albert Hammond · Échame a mí la culpa · puesto 1976 · año de su disco en español
+- Mocedades · Tómame o déjame · puesto 1974 · año del sencillo; Spotify dice 1973

@@ -90,3 +90,14 @@
 - Guns N' Roses · Sweet Child o' Mine · puesto 1987 · El single es de 1988, pero ya estaba en el disco, de 1987.
 - Laura Pausini · La soledad · puesto 1994 · Suena la versión en español, de 1994; la italiana es de 1993.
 - Taylor Swift · Cruel Summer · puesto 2019 · El single es de 2023, pero ya estaba en el disco, de 2019.
+- King África · La bomba · puesto 2000 · sin ficha propia; su disco «La bomba» es de 2000, pero ya actuaba en España en 1999
+- Don Omar · Dale Don dale · puesto 2003 · es la versión de su disco The Last Don; una fuente habla de un recopilatorio de 2002
+- Lorde · Royals · puesto 2012 · salió en el disco corto The Love Club en noviembre de 2012; como sencillo, en 2013
+- Vicco · Nochentera · puesto 2022 · publicada el 18 de diciembre de 2022; compitió en el Benidorm Fest de 2023
+- Yandel y Feid · Yandel 150 · puesto 2022 · publicada el 20 de diciembre de 2022; el disco es de 2023
+- Roxette · It Must Have Been Love · puesto 1990 · es la versión de Pretty Woman; hubo otra navideña en 1987
+- Diego Torres · Color esperanza · puesto 2001 · año del disco; el sencillo es de 2002
+- No Doubt · Don't Speak · puesto 1995 · año del disco; el sencillo es de 1996
+- Jennifer Lopez · Let's Get Loud · puesto 1999 · año del disco; el sencillo es de 2000
+- Alaska y Dinarama · Ni tú ni nadie · puesto 1984 · año del disco; el sencillo es de 1985
+- Mecano · Me cuesta tanto olvidarte · puesto 1986 · año del disco; el sencillo es posterior
